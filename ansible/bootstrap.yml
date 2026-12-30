@@ -1,0 +1,12 @@
+---
+- name: Bootstrap new Ubuntu 24.04 nodes for Kubernetes
+  hosts: k8s_cluster
+  become: true
+  roles:
+    - k8s_node
+
+- name: Bootstrap Argo CD GitOps
+  hosts: control_plane[0]
+  become: true
+  roles:
+    - argocd

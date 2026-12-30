@@ -1,0 +1,8 @@
+---
+- name: Check Kubernetes node configuration drift
+  hosts: k8s_cluster
+  become: true
+  check_mode: true
+  diff: true
+  roles:
+    - k8s_node

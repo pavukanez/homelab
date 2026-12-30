@@ -1,0 +1,8 @@
+---
+- name: Configure Tailscale HA subnet routing on Proxmox hosts
+  hosts: proxmox
+  become: true
+  vars:
+    tailscale_subnet: "192.168.1.0/24"
+  roles:
+    - tailscale_router

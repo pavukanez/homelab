@@ -1,0 +1,6 @@
+argocd_namespace: argocd
+argocd_chart_version: "10.20.14"
+argocd_repo_url: "https://github.com/pavukanez/homelab.git"
+argocd_repo_branch: "main"
+argocd_apps_path: "apps"
+kubeconfig_path: "/etc/kubernetes/admin.conf"
