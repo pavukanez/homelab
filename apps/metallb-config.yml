@@ -8,7 +8,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/pavukanez/homelab-gitops.git
+    repoURL: https://github.com/pavukanez/homelab.git
     targetRevision: main
     path: configs/metallb
   destination:
